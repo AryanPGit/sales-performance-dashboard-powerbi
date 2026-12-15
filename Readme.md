@@ -3,6 +3,9 @@
 ## Project Overview
 An interactive Power BI dashboard designed to analyze sales performance across products, regions, salespersons and months.
 
+## Dashboard Preview
+<img width="637" height="504" alt="SalesDashBoard" src="https://github.com/user-attachments/assets/f59c63ce-56e6-4d57-ae00-7f328fdde8a4" />
+
 ## Project Objectives
 - Monitor key sales performance indicators.
 - Analyze monthly revenue trends.
